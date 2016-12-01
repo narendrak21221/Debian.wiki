@@ -1,6 +1,13 @@
 # Welcome to the Debian wiki!
 
 
+*******If you want to login to Debian user using EC2 Instance*******
+
+SSH to Debian instances as user admin using your SSH key, and then sudo -i to gain root access
+
+SSH to Redhat  instances as user ec2-user using your SSH key, and then sudo bash to gain root access
+
+************* 
 
 https://www.cyberciti.biz/faq/debian-linux-install-openssh-sshd-server/ --ssh
 
