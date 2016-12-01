@@ -9,6 +9,10 @@ SSH to Redhat  instances as user ec2-user using your SSH key, and then sudo bash
 
 ************* 
 
+
+https://wiki.debian.org/Cloud/AmazonEC2Image/Jessie
+
+
 https://www.cyberciti.biz/faq/debian-linux-install-openssh-sshd-server/ --ssh
 
 
