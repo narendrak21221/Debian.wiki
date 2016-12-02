@@ -23,3 +23,15 @@ https://www.cyberciti.biz/tips/linux-pam-configuration-that-allows-or-deny-login
 edit PermitRootLogin yes
 
 /etc/init.d/ssh restart.
+
+
+when you get remove an entry from known_hosts
+----Add correct host key in /afs/ir/users/b/a/babu/.ssh/known_hosts to get rid of this message.
+
+~/.ssh$ vi known_hosts
+
+become root first and then pwd is your home directory.
+cd .ssh
+vi known_hosts
+delete additional host names.
+
