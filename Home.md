@@ -25,7 +25,7 @@ edit PermitRootLogin yes
 /etc/init.d/ssh restart.
 
 
-when you get remove an entry from known_hosts
+*******when you get remove an entry from known_hosts
 ----Add correct host key in /afs/ir/users/b/a/babu/.ssh/known_hosts to get rid of this message.
 
 ~/.ssh$ vi known_hosts
