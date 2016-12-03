@@ -29,7 +29,7 @@ vi /etc/network/interfaces
 /etc/init.d/networking restart
 
 *****
-
+*****https://wiki.debian.org/NetworkConfiguration****
 https://www.cyberciti.biz/tips/linux-pam-configuration-that-allows-or-deny-login-via-the-sshd-server.html --PAM configuration.
 
 /etc/ssh/sshd_config ---- to enable ssh of new server.
