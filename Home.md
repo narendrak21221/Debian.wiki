@@ -37,3 +37,12 @@ https://www.cyberciti.biz/tips/linux-pam-configuration-that-allows-or-deny-login
 edit PermitRootLogin yes
 
 /etc/init.d/ssh restart.
+
+
+
+**** ssh enable remove an entry from known_host
+
+
+Cd ~/.ssh
+Vi known_hosts
+Find ur entry and delete
