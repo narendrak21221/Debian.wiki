@@ -46,3 +46,8 @@ edit PermitRootLogin yes
 Cd ~/.ssh
 Vi known_hosts
 Find ur entry and delete
+
+
+nslookup hostnmae 
+
+gives you assigned ip..(do in any vm that is connected in network)
