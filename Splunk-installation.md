@@ -11,3 +11,7 @@ Start the splunk forwarder.
 /opt/splunkforwarder/bin/splunk start
 
 It will give you License Agreement, Click Enter to Read Terms and Conditions. Once its done, Splunk Installtion is done.
+
+
+
+***http://nolabnoparty.com/en/setup-ossec-with-splunk/***
