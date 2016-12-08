@@ -1,5 +1,8 @@
 OSSEC Installation Steps:
 
+Ref:https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-ossec-security-notifications-on-ubuntu-14-04
+
+
 Update packages.
 
 $apt-get -y upgrade
