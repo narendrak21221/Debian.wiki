@@ -15,3 +15,7 @@ It will give you License Agreement, Click Enter to Read Terms and Conditions. On
 
 
 ***http://nolabnoparty.com/en/setup-ossec-with-splunk/***
+
+
+*** uninstall splunkUF****
+https://docs.splunk.com/Documentation/Forwarder/6.5.1/Forwarder/Uninstalltheuniversalforwarder
