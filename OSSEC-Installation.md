@@ -367,3 +367,5 @@ I hope this has given you a taste of what OSSEC has to offer. More advanced setu
 
 For more information on OSSEC, visit the project's website at http://www.ossec.net/.
 
+http://www.ossec.net/ossec-docs/OSSEC-book-ch3.pdf
+
