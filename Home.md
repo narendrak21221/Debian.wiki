@@ -1,6 +1,8 @@
 # Welcome to the Debian wiki!
 
 
+http://cdimage.debian.org/mirror/cdimage/archive/7.11.0/amd64/iso-dvd/
+
 *******If you want to login to Debian user using EC2 Instance*******
 
 SSH to Debian instances as user admin using your SSH key, and then sudo -i to gain root access
