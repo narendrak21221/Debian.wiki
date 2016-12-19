@@ -54,3 +54,15 @@ Find ur entry and delete
 nslookup hostnmae 
 
 gives you assigned ip..(do in any vm that is connected in network)
+
+
+
+****Apache2:****
+
+--you can use this commands if you are getting errors in apache2 starting..
+
+t looks like your apache installation has broken... Please try reinstalling apache by running the following commands in the terminal:
+
+sudo apt-get purge apache2
+sudo apt-get install apache2
+***********
