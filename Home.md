@@ -66,3 +66,13 @@ t looks like your apache installation has broken... Please try reinstalling apac
 sudo apt-get purge apache2
 sudo apt-get install apache2
 ***********
+
+****commands to change ssh version******
+dpkg -i openSSH_6.0p1
+  apt-get remove openssh-server
+  wget http://mirror.aarnet.edu.au/pub/OpenBSD/OpenSSH/portable/openssh-6.7p1.tar.gz
+  tar -xvf openssh-6.7p1.tar.gz
+   cd openssh-6.7p1/
+  ./configure --prefix=/usr --sysconfdir=/etc/ssh --with-md5-passwords --with-privsep-path=/var/lib/sshd
+  make install
+  sshd -V
